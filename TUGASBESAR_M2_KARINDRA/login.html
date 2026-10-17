@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Login - Laundry Abah</title>
+  <link rel="stylesheet" href="login.css">
+</head>
+<body>
+  <main>
+    <section class="kartu">
+      <div class="ikon"></div>
+      <h1>Masuk ke Laundry Abah</h1>
+      <hr class="garis">
+      <p class="sub">Login untuk memesan layanan dan melihat status cucian Anda.</p>
+
+      <form id="formLogin" action="login.php" method="post">
+        <label for="pengguna">Email atau No. HP</label>
+        <div class="input-wrap">
+          <input type="text" id="pengguna" name="pengguna" placeholder="Masukkan Email atau No. HP" required>
+        </div>
+
+        <label for="sandi">Kata sandi</label>
+        <div class="input-wrap">
+          <input type="password" id="sandi" name="sandi" placeholder="Masukkan kata sandi" required>
+        </div>
+
+        <div class="baris">
+          <label><input type="checkbox" id="ingat"> Ingat saya</label>
+          <a href="#">Lupa kata sandi?</a>
+        </div>
+
+        <p class="pesan error" id="pesan" role="alert"></p>
+        <button type="submit" class="tombol">Lanjut</button>
+      </form>
+
+      <p class="daftar">Belum punya akun? <a href="register.html">Daftar sekarang</a></p>
+    </section>
+  </main>
+</body>
+</html>

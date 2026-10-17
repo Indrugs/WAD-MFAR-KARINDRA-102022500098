@@ -1,0 +1,226 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --biru: #3b8ddb;
+    --biru-tua: #1565c0;
+    --ungu: #5a4a8f;
+    --oranye: #e8700a;
+    --kuning: #f5a300;
+    --navy: #033457;
+    --abu: #f3f3f3;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #fff;
+    color: #111;
+    min-height: 100vh;
+    display: grid;
+    flex-direction: column;
+}
+
+.logo {
+    color: #fff;
+    
+    font-weight: bold;
+    text-decoration: none;
+}
+
+nav a {
+    color: #fff;
+    font-weight: bold;
+    text-decoration: none;
+    margin-left: 24px;
+    font-size: 15px;
+}
+
+nav a:hover,
+nav a.aktif {
+    text-decoration: underline;
+}
+
+
+main {
+    flex: 1;
+    margin: 12px;
+    border-radius: 24px;
+    padding: 48px 16px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(90deg, var(--biru-tua)  );
+}
+
+.kartu {
+    width: 100%;
+    max-width: 400px;
+    background: var(--abu);
+    border-radius: 24px;
+    padding: 36px 32px 32px;
+    text-align: center;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, .3);
+}
+
+.ikon {
+    width: 84px;
+    height: 84px;
+    margin: 0 auto 14px;
+    border-radius: 100%;
+    background: var(--oranye);
+    border: 4px solid #ddd;
+    display: grid;
+    place-items: center;
+    color: #fff;
+    font-size: 38px;
+}
+
+.kartu h1 {
+    font-size: 24px;
+    margin-bottom: 6px;
+}
+
+.garis {
+    width: 60px;
+    height: 3px;
+    background: #a9810f;
+    margin: 10px auto 12px;
+    border: 0;
+}
+
+.sub {
+    font-size: 14px;
+    color: #444;
+    margin-bottom: 24px;
+}
+
+form {
+    text-align: left;
+}
+
+label {
+    display: block;
+    font-size: 14px;
+    font-weight: bold;
+    margin-bottom: 6px;
+}
+
+.input-wrap {
+    position: relative;
+    margin-bottom: 18px;
+}
+
+input[type="text"],
+input[type="password"] {
+    width: 100%;
+    padding: 12px 14px;
+    font-size: 15px;
+    border: 2px solid #ccc;
+    border-radius: 12px;
+    background: #fff;
+    outline: none;
+}
+
+input:focus {
+    border-color: var(--biru);
+    box-shadow: 0 0 0 3px rgba(59, 141, 219, .25);
+}
+
+.input-wrap input[type="password"],
+.input-wrap input#sandi[type="text"] {
+    padding-right: 70px;
+}
+
+.lihat {
+    position: absolute;
+    right: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+    background: none;
+    border: 0;
+    color: var(--biru-tua);
+    font-weight: bold;
+    font-size: 13px;
+    cursor: pointer;
+}
+
+.baris {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 13px;
+    margin-bottom: 20px;
+}
+
+.baris label {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-weight: normal;
+    margin: 0;
+}
+
+.baris a {
+    color: var(--biru-tua);
+    text-decoration: none;
+}
+
+.baris a:hover {
+    text-decoration: underline;
+}
+
+.tombol {
+    width: 100%;
+    padding: 13px;
+    font-size: 16px;
+    font-weight: bold;
+    color: #fff;
+    background: var(--oranye);
+    border: 0;
+    border-radius: 12px;
+    cursor: pointer;
+}
+
+.tombol:hover {
+    background: #cf6208;
+}
+
+.tombol:focus-visible {
+    outline: 3px solid var(--navy);
+    outline-offset: 2px;
+}
+
+.pesan {
+    min-height: 10px;
+    
+    font-size: 13px;
+    font-weight: bold;
+    text-align: center;
+}
+
+.pesan.error {
+    color: #c0261d;
+}
+
+.pesan.ok {
+    color: #1c7a34;
+}
+
+.daftar {
+    margin-top: 20px;
+    font-size: 14px;
+    text-align: center;
+}
+
+.daftar a {
+    color: var(--biru-tua);
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.daftar a:hover {
+    text-decoration: underline;
+}
