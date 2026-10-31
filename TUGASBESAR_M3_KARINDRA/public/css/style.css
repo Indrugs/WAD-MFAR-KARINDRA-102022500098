@@ -1,0 +1,92 @@
+/* Laundry Abah - satu file CSS untuk semua halaman */
+:root {
+    --biru: #1565c0;
+    --biru-tua: #0f4c93;
+    --oranye: #e8710a;
+    --emas: #a67c00;
+    --kartu: #f3f3f3;
+    --garis-abu: #cfcfcf;
+    --redup: #555;
+    --merah: #c62828;
+}
+* { box-sizing: border-box; }
+body { margin: 0; font-family: Arial, Helvetica, sans-serif; background: var(--biru); color: #111; line-height: 1.45; }
+a { color: var(--biru); }
+
+/* ----- Tombol ----- */
+.tombol { display: inline-block; padding: 12px 22px; border: 0; border-radius: 14px; background: var(--oranye);
+          color: #fff; font: inherit; font-weight: bold; text-decoration: none; text-align: center; cursor: pointer; }
+.tombol-penuh { display: block; width: 100%; padding: 18px; font-size: 20px; border-radius: 16px; }
+.tombol-kecil { padding: 7px 14px; font-size: 14px; border-radius: 10px; }
+.tombol-putih { background: #fff; color: #111; border: 2px solid var(--garis-abu); }
+.tombol-biru { background: var(--biru); }
+.tombol-merah { background: var(--merah); }
+.tombol-hapus { background: #fff; color: var(--merah); border: 2px solid var(--merah); }
+
+/* ----- Form ----- */
+label { display: block; margin: 20px 0 8px; font-weight: bold; }
+input[type=text], input[type=email], input[type=password], textarea {
+    width: 100%; padding: 15px 20px; border: 3px solid var(--garis-abu); border-radius: 16px;
+    background: #fff; font: inherit; }
+input:focus, textarea:focus { border-color: var(--biru); outline: none; background: #eaf1fd; }
+textarea { resize: vertical; }
+.jarak { margin-top: 26px; }
+
+/* ----- Pesan ----- */
+.pesan { margin: 16px 0; padding: 12px 16px; border-radius: 12px; font-weight: bold; text-align: left; }
+.pesan-ok { background: #e8f5e9; color: #2e7d32; border: 2px solid #a5d6a7; }
+.pesan-error { background: #fdecea; color: var(--merah); border: 2px solid #f5b5b0; }
+
+/* ----- Halaman masuk & daftar ----- */
+body.auth { display: flex; justify-content: center; align-items: flex-start; min-height: 100vh; padding: 0 16px 40px; }
+.kartu { width: 100%; max-width: 600px; padding: 54px 48px 40px; background: var(--kartu);
+         border-radius: 28px; box-shadow: 0 18px 40px rgba(0, 0, 0, .28); text-align: center; }
+.kartu form { text-align: left; }
+.logo { width: 114px; height: 114px; margin: 0 auto 22px; border-radius: 50%; background: var(--oranye); box-shadow: 0 0 0 6px #e2e2e2; }
+.kartu h1 { margin: 0 0 14px; font-size: 34px; }
+.garis { width: 90px; height: 4px; margin: 0 auto 22px; background: var(--emas); }
+.sub { margin: 0 0 22px; color: var(--redup); font-size: 18px; }
+.baris-opsi { display: flex; justify-content: space-between; align-items: flex-start; margin: 22px 0 34px; }
+.cek { display: flex; align-items: center; gap: 8px; margin: 0; font-weight: normal; }
+.cek input { width: 18px; height: 18px; }
+.lupa { text-align: right; }
+.lupa summary { color: var(--biru); cursor: pointer; list-style: none; }
+.lupa summary::-webkit-details-marker { display: none; }
+.lupa p { margin: 8px 0 0; max-width: 220px; font-size: 14px; color: var(--redup); }
+.bawah { margin: 26px 0 0; }
+.bawah a { text-decoration: none; }
+
+/* ----- Halaman aplikasi (daftar & form pelanggan) ----- */
+.topbar { display: flex; justify-content: space-between; align-items: center; padding: 14px 28px; background: var(--biru-tua); color: #fff; }
+.brand { display: flex; align-items: center; gap: 12px; font-size: 22px; font-weight: bold; }
+.titik { width: 34px; height: 34px; border-radius: 50%; background: var(--oranye); box-shadow: 0 0 0 3px rgba(255, 255, 255, .35); }
+.nama-user { margin-right: 14px; }
+.isi { max-width: 1100px; margin: 28px auto; padding: 0 16px; }
+.panel { padding: 32px; background: var(--kartu); border-radius: 28px; box-shadow: 0 18px 40px rgba(0, 0, 0, .22); }
+.panel-form { max-width: 700px; margin: 0 auto; }
+.panel h1 { margin: 0 0 10px; font-size: 30px; }
+.garis-kiri { margin-left: 0; margin-bottom: 12px; }
+.sub-kiri { margin: 0; color: var(--redup); }
+.panel-kepala { display: flex; justify-content: space-between; align-items: flex-start; gap: 16px; flex-wrap: wrap; }
+.aksi-form { display: flex; gap: 12px; margin-top: 28px; }
+
+.cari { display: flex; gap: 10px; flex-wrap: wrap; margin: 22px 0 18px; }
+.cari input { flex: 1; min-width: 220px; padding: 11px 18px; border-width: 2px; border-radius: 14px; }
+.konfirmasi form { text-align: left; }
+
+.tabel-bungkus { overflow-x: auto; border: 2px solid var(--garis-abu); border-radius: 16px; background: #fff; }
+table { width: 100%; min-width: 820px; border-collapse: collapse; }
+th, td { padding: 12px 14px; text-align: left; vertical-align: top; border-bottom: 1px solid #e3e3e3; }
+th { background: #e8eef8; border-bottom: 3px solid var(--oranye); }
+.aksi { white-space: nowrap; }
+.kosong { padding: 36px 14px; text-align: center; color: var(--redup); }
+
+@media (max-width: 640px) {
+    .kartu { padding: 36px 22px 28px; }
+    .kartu h1 { font-size: 27px; }
+    .panel { padding: 22px 16px; }
+    .nama-user { display: none; }
+}
+
+/* Tambahan Laravel: tombol Keluar sekarang berupa form (POST + CSRF) */
+.topbar form { display: inline; margin: 0; }
